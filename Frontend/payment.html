@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment — Luxe Salon & Spa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-page="payment">
+  <nav class="navbar">
+    <a href="index.html" class="navbar__brand"><span class="navbar__brand-mark">L</span>Luxe Salon & Spa</a>
+    <ul class="navbar__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="stylists.html">Stylists</a></li>
+      <li><a href="booking.html">Book Now</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <a href="customer_dashboard.html" class="btn btn--ghost btn--sm">Dashboard</a>
+      <button class="btn btn--primary btn--sm" onclick="handleLogout()">Logout</button>
+      <button class="navbar__toggle">&#9776;</button>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <h1 class="page-hero__title">Complete <span>Payment</span></h1>
+      <p class="page-hero__subtitle">Securely pay for your appointment.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="booking-layout">
+        <div class="booking-form">
+          <h3 style="margin-bottom:24px">Payment Details</h3>
+          <div id="payment-summary" style="margin-bottom:24px"></div>
+          <form onsubmit="handlePayment(event)">
+            <input type="hidden" id="appointment-id" />
+            <div class="form-group">
+              <label class="form-label">Payment Method</label>
+              <select class="form-control" id="payment_method" required>
+                <option>UPI</option>
+                <option>Credit Card</option>
+                <option>Debit Card</option>
+                <option>Cash</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Amount</label>
+              <input class="form-control" id="amount-display" type="text" readonly />
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Pay Now</button>
+          </form>
+        </div>
+        <div class="booking-summary">
+          <h3>Order Summary</h3>
+          <div id="payment-summary-2"></div>
+          <p style="margin-top:16px;font-size:0.85rem;color:rgba(255,255,255,0.7)">Your payment is secured and processed instantly. You will receive a confirmation on your dashboard.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">&copy; 2026 Luxe Salon & Spa. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/script.js"></script>
+  <script>
+    // Duplicate summary into the order summary card
+    window.addEventListener("DOMContentLoaded", () => {
+      setTimeout(() => {
+        const s1 = document.getElementById("payment-summary");
+        const s2 = document.getElementById("payment-summary-2");
+        if (s1 && s2) s2.innerHTML = s1.innerHTML;
+      }, 800);
+    });
+  </script>
+</body>
+</html>

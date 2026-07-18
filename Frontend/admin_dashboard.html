@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — Luxe Salon & Spa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-page="admin-dashboard">
+  <nav class="navbar">
+    <a href="index.html" class="navbar__brand"><span class="navbar__brand-mark">L</span>Luxe Salon & Spa</a>
+    <ul class="navbar__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="stylists.html">Stylists</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <button class="btn btn--primary btn--sm" onclick="handleLogout()">Logout</button>
+      <button class="navbar__toggle">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="dashboard">
+    <div class="dashboard__header">
+      <div class="container">
+        <h1>Admin Dashboard</h1>
+        <p>Manage customers, services, stylists, appointments, and payments.</p>
+      </div>
+    </div>
+
+    <div class="dashboard__body">
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-card__num" id="stat-services">0</div>
+          <div class="stat-card__label">Services</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__num" id="stat-stylists">0</div>
+          <div class="stat-card__label">Stylists</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__num" id="stat-appointments">0</div>
+          <div class="stat-card__label">Appointments</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__num" id="stat-payments">0</div>
+          <div class="stat-card__label">Payments</div>
+        </div>
+      </div>
+
+      <div class="dashboard__tabs">
+        <button class="tab-btn active" data-tab="services" onclick="switchAdminTab('services')">Services</button>
+        <button class="tab-btn" data-tab="stylists" onclick="switchAdminTab('stylists')">Stylists</button>
+        <button class="tab-btn" data-tab="customers" onclick="switchAdminTab('customers')">Customers</button>
+        <button class="tab-btn" data-tab="appointments" onclick="switchAdminTab('appointments')">Appointments</button>
+        <button class="tab-btn" data-tab="payments" onclick="switchAdminTab('payments')">Payments</button>
+      </div>
+
+      <div id="admin-body" style="margin-top:24px">
+        <div class="loading"><div class="spinner"></div>Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
+    <div class="modal">
+      <div class="modal__head">
+        <h2 class="modal__title" id="modal-title">Add</h2>
+        <button class="modal__close" onclick="closeModal()">&times;</button>
+      </div>
+      <form id="modal-form"></form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">&copy; 2026 Luxe Salon & Spa. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/script.js"></script>
+</body>
+</html>

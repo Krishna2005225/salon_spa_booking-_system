@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Luxe Salon & Spa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-page="login">
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-card__brand"><a href="index.html">Luxe Salon & Spa</a></div>
+      <h1 class="auth-card__title">Welcome Back</h1>
+      <p class="auth-card__subtitle">Login to manage your appointments.</p>
+      <form onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label class="form-label">Login As</label>
+          <select class="form-control" id="role">
+            <option value="customer">Customer</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input class="form-control" id="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input class="form-control" id="password" type="password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">Login</button>
+      </form>
+      <p class="form-hint">New here? <a href="register.html">Create an account</a></p>
+      <p class="form-hint" style="font-size:0.8rem;color:var(--neutral-400)">Admin demo: admin@salon.com / admin123</p>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="/static/script.js"></script>
+</body>
+</html>

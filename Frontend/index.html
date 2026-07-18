@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxe Salon & Spa — Book Your Appointment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-page="home">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar__brand">
+      <span class="navbar__brand-mark">L</span>
+      Luxe Salon & Spa
+    </a>
+    <ul class="navbar__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="stylists.html">Stylists</a></li>
+      <li><a href="booking.html">Book Now</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <a href="login.html" class="btn btn--ghost btn--sm">Login</a>
+      <a href="register.html" class="btn btn--primary btn--sm">Sign Up</a>
+      <button class="navbar__toggle">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero__bg">
+      <img src="https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Salon spa" />
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <span class="hero__eyebrow">Premium Salon & Spa Experience</span>
+      <h1 class="hero__title">Relax. Rejuvenate. <span>Reveal Your Beauty.</span></h1>
+      <p class="hero__subtitle">Book appointments with top stylists and therapists. Choose from a wide range of salon and spa services tailored just for you.</p>
+      <div class="hero__actions">
+        <a href="booking.html" class="btn btn--primary">Book Appointment</a>
+        <a href="services.html" class="btn btn--ghost" style="color:#fff;border-color:rgba(255,255,255,0.4)">Explore Services</a>
+      </div>
+      <div class="hero__stats">
+        <div>
+          <div class="hero__stat-num">8+</div>
+          <div class="hero__stat-label">Services</div>
+        </div>
+        <div>
+          <div class="hero__stat-num">6+</div>
+          <div class="hero__stat-label">Expert Stylists</div>
+        </div>
+        <div>
+          <div class="hero__stat-num">500+</div>
+          <div class="hero__stat-label">Happy Clients</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Featured Services -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-head__eyebrow">What We Offer</div>
+        <h2 class="section-head__title">Featured <span>Services</span></h2>
+        <p class="section-head__subtitle">Discover our most popular treatments curated by industry experts.</p>
+      </div>
+      <div class="grid grid--3" id="featured-services">
+        <div class="loading"><div class="spinner"></div>Loading services...</div>
+      </div>
+      <div class="text-center" style="margin-top:32px">
+        <a href="services.html" class="btn btn--ghost">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Stylists -->
+  <section class="section section--tight section--tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-head__eyebrow">Meet The Team</div>
+        <h2 class="section-head__title">Popular <span>Stylists</span></h2>
+        <p class="section-head__subtitle">Our certified professionals are ready to make you look and feel your best.</p>
+      </div>
+      <div class="grid grid--4" id="popular-stylists">
+        <div class="loading"><div class="spinner"></div>Loading stylists...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="background:linear-gradient(135deg,var(--primary-600),var(--primary-800));color:#fff;text-align:center">
+    <div class="container">
+      <h2 style="color:#fff;font-size:2.4rem;margin-bottom:16px">Ready to Book Your Appointment?</h2>
+      <p style="color:rgba(255,255,255,0.85);max-width:560px;margin:0 auto 32px">Join hundreds of satisfied clients who trust Luxe Salon & Spa for their beauty and wellness needs.</p>
+      <a href="register.html" class="btn btn--dark">Get Started Today</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">Luxe Salon & Spa</div>
+          <p>Premium salon and spa services. Book your appointment online and experience luxury like never before.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="stylists.html">Stylists</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="customer_dashboard.html">My Dashboard</a></li>
+            <li><a href="admin_dashboard.html">Admin</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li>123 Beauty Street</li>
+            <li>+91 98765 43210</li>
+            <li>hello@luxesalon.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">&copy; 2026 Luxe Salon & Spa. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/script.js"></script>
+</body>
+</html>

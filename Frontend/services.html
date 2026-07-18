@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Luxe Salon & Spa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-page="services">
+  <nav class="navbar">
+    <a href="index.html" class="navbar__brand"><span class="navbar__brand-mark">L</span>Luxe Salon & Spa</a>
+    <ul class="navbar__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="stylists.html">Stylists</a></li>
+      <li><a href="booking.html">Book Now</a></li>
+    </ul>
+    <div class="navbar__actions">
+      <a href="login.html" class="btn btn--ghost btn--sm">Login</a>
+      <a href="register.html" class="btn btn--primary btn--sm">Sign Up</a>
+      <button class="navbar__toggle">&#9776;</button>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <h1 class="page-hero__title">Our <span>Services</span></h1>
+      <p class="page-hero__subtitle">Explore our full range of salon and spa treatments delivered by expert professionals.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div style="max-width:480px;margin:0 auto 32px">
+        <input class="form-control" id="service-search" type="text" placeholder="Search services..." onkeyup="searchServices()" />
+      </div>
+      <div class="filter-bar">
+        <button class="filter-chip active" onclick="filterServices('All')">All</button>
+        <button class="filter-chip" onclick="filterServices('Hair Cut')">Hair Cut</button>
+        <button class="filter-chip" onclick="filterServices('Hair Styling')">Hair Styling</button>
+        <button class="filter-chip" onclick="filterServices('Hair Coloring')">Hair Coloring</button>
+        <button class="filter-chip" onclick="filterServices('Facial')">Facial</button>
+        <button class="filter-chip" onclick="filterServices('Spa')">Spa</button>
+        <button class="filter-chip" onclick="filterServices('Massage')">Massage</button>
+        <button class="filter-chip" onclick="filterServices('Manicure')">Manicure</button>
+        <button class="filter-chip" onclick="filterServices('Pedicure')">Pedicure</button>
+      </div>
+      <div class="grid grid--3" id="services-grid">
+        <div class="loading"><div class="spinner"></div>Loading services...</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">&copy; 2026 Luxe Salon & Spa. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
